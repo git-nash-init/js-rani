@@ -1,5 +1,9 @@
 # JS Rani Foods® — Brand Landing Page
 
+## Preview
+
+<img src="./preview.png" alt="Preview screenshot" width="1200" />
+
 An elegant, animated single-page website for **JS Rani Foods®** (a brand of M/s Jagdamba Store,
 Dibrugarh, Assam) — premium Cow Ghee, A2 Cow Ghee & Pure Organic Ghee for HORECA and commercial
 kitchens. The design reuses the brand's exact packaging theme: deep emerald green, antique gold and
