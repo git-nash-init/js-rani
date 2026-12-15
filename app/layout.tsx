@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Cinzel, Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
+import { TimeMachineScroll } from "../components/TimeMachineScroll";
 
 const cinzel = Cinzel({
   subsets: ["latin"],
@@ -123,6 +124,7 @@ export default function RootLayout({
       className={`${cinzel.variable} ${cormorant.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <TimeMachineScroll />
         {children}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-0XXJRTHZQ6"
